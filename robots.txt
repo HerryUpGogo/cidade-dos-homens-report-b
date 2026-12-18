@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://cidade-dos-homens-report-b.netlify.app/sitemap.xml
+Sitemap: https://herryupgogo.github.io/cidade-dos-homens-report-b/sitemap.xml
 
